@@ -1,0 +1,68 @@
+[
+  {
+    "id": "job-001",
+    "nama_usaha": "Kopi Senja Tamantirto",
+    "posisi": "Barista Part Time",
+    "lokasi_patokan": "Jl. Ring Road Selatan, dekat Bundaran Tamantirto",
+    "tipe_shift": "Weekday Sore/Malam",
+    "jam_kerja": "Senin-Jumat, 16.00-22.00 WIB (pilih 3-4 hari)",
+    "kisaran_gaji": "Rp 50.000-70.000 / shift + uang makan",
+    "syarat_utama": "Mahasiswa aktif, jujur, bisa kerja tim, tidak merokok saat shift",
+    "nomor_wa": "6281234567001"
+  },
+  {
+    "id": "job-002",
+    "nama_usaha": "Ayam Geprek Geblagan",
+    "posisi": "Crew Dapur & Kasir",
+    "lokasi_patokan": "Geblagan, Kasihan (seberang gang menuju kos mahasiswa)",
+    "tipe_shift": "Fleksibel Kuliah",
+    "jam_kerja": "Shift fleksibel, 4-6 jam/hari (bisa menyesuaikan jadwal kuliah)",
+    "kisaran_gaji": "Rp 1.200.000-1.600.000 / bulan",
+    "syarat_utama": "Mahasiswa UMY/UAA, rajin, bisa handle ramai, domisili sekitar Tamantirto",
+    "nomor_wa": "6281234567002"
+  },
+  {
+    "id": "job-003",
+    "nama_usaha": "Laundry Express Ngebel",
+    "posisi": "Penjaga Outlet Laundry",
+    "lokasi_patokan": "Ngebel, Tamantirto (dekat area kos putra UMY)",
+    "tipe_shift": "Weekday Sore/Malam",
+    "jam_kerja": "Senin-Jumat, 15.00-21.00 WIB",
+    "kisaran_gaji": "Rp 900.000-1.100.000 / bulan",
+    "syarat_utama": "Teliti, bertanggung jawab, bisa operasi mesin cuci dasar, minimal semester 2",
+    "nomor_wa": "6281234567003"
+  },
+  {
+    "id": "job-004",
+    "nama_usaha": "Toko Roti Brawijaya",
+    "posisi": "Pramuniaga & Packing",
+    "lokasi_patokan": "Jl. Brawijaya, Tamantirto (ruko dekat minimarket)",
+    "tipe_shift": "Weekend Only",
+    "jam_kerja": "Sabtu-Minggu, 08.00-15.00 WIB",
+    "kisaran_gaji": "Rp 75.000 / hari + bonus target",
+    "syarat_utama": "Ramah, rapi, bisa kerja akhir pekan, mahasiswa aktif diutamakan",
+    "nomor_wa": "6281234567004"
+  },
+  {
+    "id": "job-005",
+    "nama_usaha": "Warmindo Mas Bro",
+    "posisi": "Pelayan & Helper Dapur",
+    "lokasi_patokan": "Jl. Ring Road Selatan, sebelah barat kampus UMY",
+    "tipe_shift": "Fleksibel Kuliah",
+    "jam_kerja": "Shift pagi/siang/malam, 5 jam/shift (bisa atur jadwal mingguan)",
+    "kisaran_gaji": "Rp 45.000-60.000 / shift + makan",
+    "syarat_utama": "Siap kerja cepat, komunikatif, mahasiswa sekitar Kasihan diprioritaskan",
+    "nomor_wa": "6281234567005"
+  },
+  {
+    "id": "job-006",
+    "nama_usaha": "Studio Foto Ceria",
+    "posisi": "Admin & Asisten Fotografer",
+    "lokasi_patokan": "Jl. Brawijaya, Tamantirto (lantai 2 ruko dekat fotokopi)",
+    "tipe_shift": "Weekend Only",
+    "jam_kerja": "Sabtu-Minggu, 10.00-18.00 WIB",
+    "kisaran_gaji": "Rp 100.000 / hari",
+    "syarat_utama": "Minat di fotografi, bisa pakai Canva dasar, punya HP kamera bagus jadi nilai plus",
+    "nomor_wa": "6281234567006"
+  }
+]
